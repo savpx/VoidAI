@@ -38,6 +38,4 @@ Coming with the first release. There is no inference code or usage example yet.
 
 ## License
 
-VoidAI is planned to be released under the Apache License 2.0. See
-[LICENSE](LICENSE). The final licence choice will be confirmed before the
-first release.
+VoidAI is released under the Apache License 2.0. See [LICENSE](LICENSE).
