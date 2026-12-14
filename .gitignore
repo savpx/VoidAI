@@ -1,0 +1,46 @@
+# Safety net: secrets, local editor and development environment artifacts that
+# must never be committed to this public release repository.
+#
+# Note: large model weight files (*.safetensors) are intentionally NOT ignored.
+# They are release artifacts. Storage is handled via Git LFS or Hugging Face
+# Hub at release time.
+
+# Secrets and environment files
+.env
+.env.*
+
+# Local tooling and editors
+.opencode/
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs
+logs/
+logs/*.log
+
+# Checkpoints and serialized weights
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.pkl
+*.pickle
+
+# Local-only development materials
+datasets/
+research/
+
+# Misc
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Experiment tracking
+wandb/
+mlruns/
